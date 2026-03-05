@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container nav">
+
+            <div class="nav-left">
+                <div class="logo">
+                    <img src="images/logo.png" alt="Company Logo">
+                </div>
+
+                <ul class="nav-list">
+                    <li><a href="#">How we Work</a></li>
+                    <li><a href="#">Find an Agent</a></li>
+                    <li><a href="#">Knowledge Center</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#" class="sign-in">Sign In</a>
+                <a href="#" class="btn-join">Join Now</a>
+            </div>
+
+            <div class="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container hero-wrapper">
+
+            <div class="hero-content">
+                <h1>Search our listings for your next purchase</h1>
+
+                <div class="rectangle">
+                    <div class="search-bar">
+                        <span class="location-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </span>
+
+                        <input type="text" class="search-input" placeholder="Enter City, neighborhood, ZIP, or address">
+
+                        <button class="search-btn">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="images/home.png" alt="Real estate illustration">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="featured-properties">
+        <div class="container">
+            <h2>Our Featured Listing</h2>
+
+            <div class="properties-grid">
+                <div class="property-card">
+
+                    <div class="property-image">
+                        <img src="images/property1.png" alt="Apartment">
+
+                        <span class="badge new">New</span>
+
+                        <div class="agent">
+                            <img src="images/agent.svg" alt="Agent">
+                        </div>
+                    </div>
+
+                    <div class="property-content">
+                        <h3>Apartment#1</h3>
+                        <span class="distance">
+                            <i class="fa-solid fa-location-dot"></i>
+                            1.1km away
+                        </span>
+
+                        <p class="location">Bronx, NY 10459</p>
+
+                        <div class="property-info">
+                            <img src="images/home-icons/bed.svg" alt="Bedrooms" class="verified-icon">
+                            <img src="images/home-icons/wifi.svg" alt="WiFi" class="verified-icon">
+                            <img src="images/home-icons/bath.svg" alt="Bathrooms" class="verified-icon">
+                            <img src="images/home-icons/air-conditioner.svg" alt="Air Conditioner"
+                                class="verified-icon">
+                            <img src="images/home-icons/bench.svg" alt="Amenities" class="verified-icon">
+                        </div>
+
+                        <span class="divider"></span>
+
+                        <div class="property-footer">
+                            <div class="price">$30,000</div>
+
+                            <div class="actions">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-solid fa-share-nodes"></i>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="property-card">
+
+                    <div class="property-image">
+                        <img src="images/property2.png" alt="Apartment">
+
+                        <span class="badge-rent">Rent</span>
+
+                        <div class="agent">
+                            <img src="images/agent.svg" alt="Agent">
+                        </div>
+                    </div>
+
+                    <div class="property-content">
+                        <h3>Apartment#2</h3>
+                        <span class="distance">
+                            <i class="fa-solid fa-location-dot"></i>
+                            1.1km away
+                        </span>
+
+                        <div class="property-meta">
+                            <p class="location">Bronx, NY 10459</p>
+                        </div>
+
+                        <div class="property-info">
+                            <img src="images/home-icons/bed.svg" alt="Bedrooms" class="verified-icon">
+                            <img src="images/home-icons/wifi.svg" alt="WiFi" class="verified-icon">
+                            <img src="images/home-icons/bath.svg" alt="Bathrooms" class="verified-icon">
+                            <img src="images/home-icons/air-conditioner.svg" alt="Air Conditioner"
+                                class="verified-icon">
+                            <img src="images/home-icons/bench.svg" alt="Amenities" class="verified-icon">
+                        </div>
+
+                        <span class="divider"></span>
+
+                        <div class="property-footer">
+                            <div class="price">$123/Month</div>
+
+                            <div class="actions">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-solid fa-share-nodes"></i>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="property-card">
+
+                    <div class="property-image">
+                        <img src="images/property3.png" alt="Apartment">
+
+                        <span class="badge new">New</span>
+                        <span class="badge-sale">Sale</span>
+
+                        <div class="agent">
+                            <img src="images/agent.svg" alt="Agent">
+                        </div>
+                    </div>
+
+                    <div class="property-content">
+                        <h3>Apartment#3</h3>
+                        <span class="distance">
+                            <i class="fa-solid fa-location-dot"></i>
+                            1.1km away
+                        </span>
+
+                        <p class="location">Bronx, NY 10459</p>
+
+                        <div class="property-info">
+                            <img src="images/home-icons/bed.svg" alt="Bedrooms" class="verified-icon">
+                            <img src="images/home-icons/wifi.svg" alt="WiFi" class="verified-icon">
+                            <img src="images/home-icons/bath.svg" alt="Bathrooms" class="verified-icon">
+                            <img src="images/home-icons/air-conditioner.svg" alt="Air Conditioner"
+                                class="verified-icon">
+                            <img src="images/home-icons/bench.svg" alt="Amenities" class="verified-icon">
+                        </div>
+                        <span class="divider"></span>
+
+                        <div class="property-footer">
+                            <div class="price">$30,000</div>
+
+                            <div class="actions">
+                                <i class="fa-regular fa-heart"></i>
+                                <i class="fa-solid fa-share-nodes"></i>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="counter">
+                <span>
+                    <img src="images/dots.svg" alt="Pagination dots" class="dots-img">
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- EVENTS SECTION -->
+    <section class="events-section">
+        <div class="container">
+            <h2>Events</h2>
+
+            <div class="tabs">
+                <button class="tab active">All</button>
+                <button class="tab">Upcoming</button>
+                <button class="tab">Past</button>
+            </div>
+
+            <div class="events-container">
+
+                <!-- Card 1 -->
+                <div class="event-card">
+                    <div class="image-wrapper">
+                        <img src="images/lorem1.png" alt="event">
+
+                        <span class="category personal">Personal</span>
+
+                        <div class="arrow-btn-previous">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </div>
+
+                        <div class="date-badge">
+                            <span>08</span>
+                            <small>OCT</small>
+                        </div>
+                    </div>
+
+                    <div class="event-content">
+
+                        <div class="event-row">
+                            <h3>Lorem ipsum</h3>
+                            <div class="top-icons">
+                                <img src="images/button-plus.png">
+                                <img src="images/icons-share.svg">
+                            </div>
+                        </div>
+
+                        <div class="event-row">
+                            <p>7:30 - 10:30PM @someplace</p>
+                            <div class="attendees">
+                                <i class="fa-solid fa-users icon-outline"></i>
+                                <span>95</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Card 2 -->
+                <div class="event-card">
+                    <div class="image-wrapper">
+                        <img src="images/lorem2.png" alt="event">
+                        <span class="category personal">Personal</span>
+
+                        <div class="date-badge">
+                            <span>08</span>
+                            <small>OCT</small>
+                        </div>
+                    </div>
+
+                    <div class="event-content">
+
+                        <div class="event-row">
+                            <h3>Lorem ipsum</h3>
+                            <div class="top-icons">
+                                <img src="images/button-plus.png">
+                                <img src="images/icons-share.svg">
+                            </div>
+                        </div>
+
+                        <div class="event-row">
+                            <p>7:30 - 10:30PM @someplace</p>
+                            <div class="attendees">
+                                <i class="fa-solid fa-users icon-outline"></i>
+                                <span>182</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Card 3 -->
+                <div class="event-card">
+                    <div class="image-wrapper">
+                        <img src="images/lorem3.png" alt="event">
+                        <span class="category webinar">Webinar</span>
+
+                        <div class="date-badge">
+                            <span>08</span>
+                            <small>OCT</small>
+                        </div>
+                    </div>
+
+                    <div class="event-content">
+
+                        <div class="event-row">
+                            <h3>Lorem ipsum</h3>
+                            <div class="top-icons">
+                                <img src="images/button-plus.png">
+                                <img src="images/icons-share.svg">
+                            </div>
+                        </div>
+
+                        <div class="event-row">
+                            <p>7:30 - 10:30PM @someplace</p>
+                            <div class="attendees">
+                                <i class="fa-solid fa-users icon-outline"></i>
+                                <span>73</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Card 4 -->
+                <div class="event-card">
+                    <div class="image-wrapper">
+                        <img src="images/lorem4.png" alt="event">
+                        <span class="category webinar">Webinar</span>
+
+                        <div class="arrow-btn-next">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </div>
+
+                        <div class="date-badge">
+                            <span>08</span>
+                            <small>OCT</small>
+                        </div>
+                    </div>
+
+                    <div class="event-content">
+
+                        <div class="event-row">
+                            <h3>Lorem ipsum</h3>
+                            <div class="top-icons">
+                                <img src="images/button-plus.png">
+                                <img src="images/icons-share.svg">
+                            </div>
+                        </div>
+
+                        <div class="event-row">
+                            <p>7:30 - 10:30PM @someplace</p>
+                            <div class="attendees">
+                                <i class="fa-solid fa-users icon-outline"></i>
+                                <span>41</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- REVERIFI SECTION -->
+    <section class="reverifi">
+        <div class="container">
+            <div class="reverifi-container">
+
+                <!-- LEFT CONTENT -->
+                <div class="reverifi-left">
+                    <h2 class="reverifi-title">
+                        reverifi<span>+</span>
+                    </h2>
+
+                    <p>
+                        Search our network and find your supporting team
+                        to complete the process
+                    </p>
+
+                    <button class="reverifi-btn">See More</button>
+                </div>
+
+                <!-- RIGHT SERVICES -->
+                <div class="reverifi-services">
+
+                    <div class="service">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                        <span>Attorney</span>
+                    </div>
+
+                    <div class="service">
+                        <i class="fa-solid fa-camera"></i>
+                        <span>Photographer</span>
+                    </div>
+
+                    <div class="service">
+                        <i class="fa-solid fa-user"></i>
+                        <span>Agent</span>
+                    </div>
+
+                    <div class="service">
+                        <i class="fa-solid fa-broom"></i>
+                        <span>Cleaning Services</span>
+                    </div>
+
+                    <div class="service">
+                        <i class="fa-solid fa-house-chimney"></i>
+                        <span>Home Inspectors</span>
+                    </div>
+
+                    <div class="service">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Insurance Provider</span>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LISTINGS SECTION -->
+    <section class="listings">
+        <div class="container">
+            <h2>Explore our Listings</h2>
+
+            <div class="listings-grid">
+
+                <!-- BIG IMAGE -->
+                <div class="listing big">
+                    <img src="images/new-york.png" alt="New York">
+                    <div class="listing-overlay">
+                        <h3>New York</h3>
+                        <p><span>2</span> Listings</p>
+                        <div class="mobile-dots">
+                            <span>
+                                <img src="images/dots.svg" alt="Pagination dots" class="dots-img">
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SMALL IMAGES -->
+                <div class="listing">
+                    <img src="images/california.png" alt="California">
+                    <div class="listing-overlay">
+                        <h3>California</h3>
+                        <p><span>43</span> Listings</p>
+                    </div>
+                </div>
+
+                <div class="listing">
+                    <img src="images/florida.png" alt="Florida">
+                    <div class="listing-overlay">
+                        <h3>Florida</h3>
+                        <p><span>23</span> Listings</p>
+                    </div>
+                </div>
+
+                <div class="listing">
+                    <img src="images/hawaii.png" alt="Hawaii">
+                    <div class="listing-overlay">
+                        <h3>Hawaii</h3>
+                        <p><span>53</span> Listings</p>
+                    </div>
+                </div>
+
+                <div class="listing">
+                    <img src="images/alaska.png" alt="Alaska">
+                    <div class="listing-overlay">
+                        <h3>Alaska</h3>
+                        <p><span>5</span> Listings</p>
+                    </div>
+                </div>
+
+                <div class="listing">
+                    <img src="images/new-jersey.png" alt="New Jersey">
+                    <div class="listing-overlay">
+                        <h3>New Jersey</h3>
+                        <p><span>89</span> Listings</p>
+                    </div>
+                </div>
+
+                <div class="listing">
+                    <img src="images/georgia.png" alt="Georgia">
+                    <div class="listing-overlay">
+                        <h3>Georgia</h3>
+                        <p><span>17</span> Listings</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="claim-section">
+
+        <div class="claim-overlay">
+            <h2>Claim your Address</h2>
+
+            <div class="claim-box">
+                <span class="claim-location-icon">
+                    <i class="fa fa-map-marker-alt"></i>
+                </span>
+
+                <input type="text" placeholder="Enter your Address">
+
+                <button class="claim-btn">
+                    <i class="fa fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+    <section class="join-us">
+        <div class="join-overlay">
+            <div class="text-with-logo">
+                <span class="journey">Start your real estate journey with</span>
+                <img src="images/logo-white.png" alt="Logo white">
+            </div>
+            <button class="join-btn">Join Us</button>
+        </div>
+
+    </section>
+    <footer class="footer">
+
+        <!-- Main Footer Area -->
+        <div class="footer-main">
+            <div class="container">
+
+                <!-- Social Icons -->
+                <div class="social-icons">
+                    <img src="images/facebook.svg" alt="Facebook">
+                    <img src="images/instagram.svg" alt="Instagram">
+                    <img src="images/youtube.svg" alt="YouTube">
+                    <img src="images/linkedin.svg" alt="LinkedIn">
+                </div>
+
+                <div class="footer-grid">
+
+                    <!-- Column 1 -->
+                    <div class="footer-col">
+                        <h3 class="logo">
+                            <image src="images/logo.png" alt="Company Logo">
+                        </h3>
+                        <div class="footer-info">
+
+                            <p>
+                                <i class="fa-solid fa-location-dot icon-outline"></i> 712-427-1242
+                            </p>
+                            <p>
+                                <i class="fa-solid fa-envelope icon-outline"></i>
+                                support@example.com
+                            </p>
+                            <p>
+                                <i class="fa-solid fa-phone icon-outline"></i>
+                                319-764-9876
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Column 2 -->
+                    <div class="footer-col">
+                        <h4>Helpful Link</h4>
+                        <ul>
+                            <li><a href="#">Sign in</a></li>
+                            <li><a href="#">Support</a></li>
+                            <li><a href="#">FAQ's</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3 -->
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About us</a></li>
+                            <li><a href="#">Privacy</a></li>
+                            <li><a href="#">Terms of use</a></li>
+                            <li><a href="#">Accessibility</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4 -->
+                    <div class="footer-col">
+                        <h4>Subscribe to our Newsletter</h4>
+                        <div class="newsletter">
+                            <input type="email" placeholder="Subscribe to our Newsletter">
+                            <button>Subscribe</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Black Bar -->
+        <div class="footer-bottom">
+            <p>Copyright © 2021 Reverifi. All rights reserved</p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
